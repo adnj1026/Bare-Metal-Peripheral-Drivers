@@ -226,3 +226,7 @@ no firm ware work done.
 
 [2026-03-10]
 - wrote SPI and UART bare metal code.
+
+[2026-11-28]
+- no work done
+
